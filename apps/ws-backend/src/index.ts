@@ -1,8 +1,7 @@
 import { WebSocketServer } from 'ws';
 import jwt from "jsonwebtoken"
-import { JWT_SECRET } from "./config"
-
 const wss = new WebSocketServer({ port: 8080 });
+import { JWT_SECRET } from "@repo/backend-common/config3"
 
 wss.on('connection', function connection(ws, req) {
 
